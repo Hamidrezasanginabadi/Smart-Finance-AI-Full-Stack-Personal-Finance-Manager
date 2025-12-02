@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+jinja2
+pydantic
+scikit-learn
+python-jose
+passlib[bcrypt]
